@@ -2,7 +2,7 @@
 ! Description: Domains associated with phishing, impersonation and other suspicious activity.
 ! Source: Curated security indicators, Sekoia Feed IOC and phishing email analysis
 ! Format: Adblock Plus-compatible rules
-! Last reviewed: 2026-10-09
+! Last reviewed: 2026-12-09
 ! False positives: Report through the repository Issues page
 
 ! Santander impersonation
