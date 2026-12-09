@@ -42,3 +42,6 @@
 ||buzzvideo.online^
 ||auth-code-verif.bee^
 ||espana-notario.wetransfer.com^
+
+! Suplantacion IONOS
+||xn--ins-gnab.com^$important
